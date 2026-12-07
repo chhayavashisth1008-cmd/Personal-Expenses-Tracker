@@ -1,0 +1,5 @@
+type,amount,category,date
+Income,5000.0,Scholarship,
+Income,10000.0,Salary,
+Expense,2000.0,Food,
+Income,200000.0,45000,2026-12-06
